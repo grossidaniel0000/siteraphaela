@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dra. Raphaela Grossi - Advogada Trabalhista e Previdenciária no Rio de Janeiro. Orientação jurídica humanizada, transparente e especializada.">
+    <meta name="keywords" content="Advogada Trabalhista Rio de Janeiro, Advogada Previdenciária Rio de Janeiro, Direitos Trabalhistas RJ, Benefícios INSS RJ, Advogada Trabalhista e Previdenciária RJ">
+    <title>Dra. Raphaela Grossi | Advogada Trabalhista e Previdenciária - RJ</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* Variáveis de Cores */
+        :root {
+            --bg-primary: #F7F2EC;    /* Bege Claro */
+            --bg-secondary: #FCFAF7;  /* Off White */
+            --bg-support: #E9DDD0;    /* Bege Areia */
+            --title-color: #5A4A3F;   /* Marrom Café */
+            --text-color: #8A7463;    /* Taupe */
+            --cta-main: #7C8B76;      /* Verde Sálvia */
+            --cta-hover: #65705F;
+            --white: #FFFFFF;
+        }
+
+        /* Resets & Globals */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            color: var(--text-color);
+            background-color: var(--bg-secondary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--title-color);
+            font-weight: 600;
+        }
+
+        p {
+            font-size: 1.05rem;
+            margin-bottom: 1rem;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Botões */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: 4px;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            gap: 10px;
+        }
+
+        .btn-primary {
+            background-color: var(--cta-main);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: var(--cta-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(124, 139, 118, 0.2);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--title-color);
+            border: 1px solid var(--title-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--bg-support);
+            transform: translateY(-2px);
+        }
+
+        /* Animações de Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* --- 1. HERO SECTION --- */
+        .hero {
+            background-color: var(--bg-primary);
+            padding: 100px 0 80px;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p.subtitle {
+            font-size: 1.15rem;
+            margin-bottom: 30px;
+            color: var(--text-color);
+        }
+
+        .hero-list {
+            margin-bottom: 40px;
+        }
+
+        .hero-list li {
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 500;
+        }
+
+        .hero-list li i {
+            color: var(--cta-main);
+            font-size: 1.2rem;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 500px;
+            height: auto; 
+            aspect-ratio: 1 / 1.05; 
+            border-radius: 8px 80px 8px 80px; 
+            box-shadow: 0 15px 35px rgba(90, 74, 63, 0.15);
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- 2. BARRA DE CREDIBILIDADE --- */
+        .credibility-bar {
+            background-color: var(--bg-secondary);
+            padding: 30px 0;
+            border-bottom: 1px solid var(--bg-support);
+        }
+
+        .credibility-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .credibility-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--title-color);
+            font-weight: 500;
+            font-size: 1rem;
+        }
+
+        .credibility-item i {
+            color: var(--cta-main);
+        }
+
+        /* --- 3. SOBRE --- */
+        .about {
+            padding: 100px 0;
+            background-color: var(--bg-secondary);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 4px;
+            height: 500px;
+            object-fit: cover;
+        }
+
+        .about-text h2 {
+            font-size: 2.8rem;
+            margin-bottom: 25px;
+        }
+
+        /* --- 4. SERVIÇOS --- */
+        .services {
+            padding: 100px 0;
+            background-color: var(--bg-primary);
+        }
+
+        .services-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .services-header h2 {
+            font-size: 2.8rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .service-category {
+            grid-column: 1 / -1;
+            font-size: 1.8rem;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: var(--title-color);
+            border-bottom: 1px solid var(--bg-support);
+            padding-bottom: 10px;
+        }
+
+        .service-card {
+            background-color: var(--bg-secondary);
+            padding: 40px 30px;
+            border-radius: 8px;
+            border: 1px solid var(--bg-support);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .service-card:hover {
+            box-shadow: 0 15px 30px rgba(90, 74, 63, 0.05);
+            transform: translateY(-5px);
+            border-color: var(--bg-support);
+        }
+
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--cta-main);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            font-family: 'Manrope', sans-serif;
+            color: var(--title-color);
+        }
+
+        /* --- 5. IDENTIFICAÇÃO --- */
+        .identification {
+            background-color: var(--bg-support);
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .identification h2 {
+            font-size: 2.8rem;
+            margin-bottom: 40px;
+        }
+
+        .checklist-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            text-align: left;
+            max-width: 900px;
+            margin: 0 auto 40px auto;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            background-color: var(--bg-secondary);
+            padding: 20px;
+            border-radius: 4px;
+        }
+
+        .checklist-item i {
+            color: var(--cta-main);
+            margin-top: 5px;
+        }
+
+        .identification-final {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--title-color);
+            font-weight: 500;
+        }
+
+        /* --- 6. DIFERENCIAIS --- */
+        .differentials {
+            padding: 100px 0;
+            background-color: var(--bg-secondary);
+        }
+
+        .differentials-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .differentials-header h2 {
+            font-size: 2.8rem;
+        }
+
+        .differentials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .diff-card {
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        .diff-card i {
+            font-size: 2rem;
+            color: var(--cta-main);
+            margin-bottom: 20px;
+            background-color: var(--bg-primary);
+            width: 80px;
+            height: 80px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+
+        .diff-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .diff-card p {
+            font-size: 0.95rem;
+        }
+
+        /* --- 7. CTA PRINCIPAL --- */
+        .cta-section {
+            background-color: var(--cta-main);
+            padding: 80px 0;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .cta-section h2 {
+            color: var(--white);
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            color: var(--bg-secondary);
+        }
+
+        .cta-section .btn-primary {
+            background-color: var(--white);
+            color: var(--cta-main);
+        }
+
+        .cta-section .btn-primary:hover {
+            background-color: var(--bg-secondary);
+            color: var(--cta-hover);
+        }
+
+        /* --- 8. FAQ --- */
+        .faq {
+            padding: 100px 0;
+            background-color: var(--bg-primary);
+        }
+
+        .faq-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .faq-header h2 {
+            font-size: 2.8rem;
+        }
+
+        .accordion {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .accordion-item {
+            background-color: var(--bg-secondary);
+            border: 1px solid var(--bg-support);
+            margin-bottom: 15px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .accordion-header {
+            padding: 20px 30px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--title-color);
+            transition: background-color 0.3s ease;
+        }
+
+        .accordion-header:hover {
+            background-color: var(--bg-primary);
+        }
+
+        .accordion-header i {
+            color: var(--cta-main);
+            transition: transform 0.3s ease;
+        }
+
+        .accordion-item.active .accordion-header i {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            background-color: var(--bg-secondary);
+        }
+
+        .accordion-content p {
+            padding: 0 30px 20px 30px;
+            margin: 0;
+            font-size: 0.95rem;
+        }
+
+        /* --- 9. RODAPÉ --- */
+        footer {
+            background-color: var(--title-color);
+            color: var(--bg-primary);
+            padding: 80px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .footer-logo h3 {
+            color: var(--white);
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-logo p {
+            font-size: 0.9rem;
+            color: var(--bg-support);
+        }
+
+        .footer-info h4, .footer-links h4 {
+            color: var(--white);
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .footer-info p {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+
+        .footer-info i {
+            color: var(--cta-main);
+            margin-top: 4px;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li a {
+            color: var(--bg-primary);
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links ul li a:hover {
+            color: var(--cta-main);
+        }
+
+        .footer-disclaimer {
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 30px;
+            font-size: 0.8rem;
+            color: var(--bg-support);
+        }
+
+        /* --- BOTÃO FLUTUANTE WHATSAPP --- */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 15px rgba(0,0,0,0.15);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128C7E;
+            transform: scale(1.05);
+        }
+
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        /* --- RESPONSIVIDADE --- */
+        @media (max-width: 992px) {
+            .hero-content, .about-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero-text h1, .about-text h2, .services-header h2, .identification h2, .differentials-header h2, .faq-header h2 {
+                font-size: 2.2rem;
+            }
+            .hero-list li {
+                justify-content: center;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            .hero {
+                padding-top: 60px;
+            }
+            .credibility-content {
+                justify-content: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+            .hero-image img {
+                border-radius: 8px 40px 8px 40px;
+            }
+            .about-image img {
+                height: 350px;
+            }
+            .cta-section h2 {
+                font-size: 2rem;
+            }
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero" id="inicio">
+        <div class="container hero-content">
+            <div class="hero-text reveal">
+                <h1>Orientação Jurídica para Proteger Seus Direitos Trabalhistas e Previdenciários</h1>
+                <p class="subtitle">Se você é trabalhador, aposentado, pensionista ou segurado do INSS e precisa de orientação jurídica, conte com atendimento especializado, transparente e próximo para analisar sua situação e esclarecer seus direitos.</p>
+                
+                <ul class="hero-list">
+                    <li><i class="fa-solid fa-check"></i> Atendimento Humanizado</li>
+                    <li><i class="fa-solid fa-check"></i> Direito Trabalhista e Previdenciário</li>
+                    <li><i class="fa-solid fa-check"></i> Atendimento Online e Presencial</li>
+                    <li><i class="fa-solid fa-check"></i> Rio de Janeiro e todo o Brasil</li>
+                </ul>
+
+                <div class="hero-buttons">
+                    <a href="https://wa.me/5521999782494" target="_blank" class="btn btn-primary">
+                        <i class="fa-brands fa-whatsapp"></i> Falar pelo WhatsApp
+                    </a>
+                    <a href="#servicos" class="btn btn-secondary">
+                        Solicitar uma Análise Inicial
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image reveal">
+                <img src="1758022198316.jpg" alt="Dra. Raphaela Grossi - Advogada Trabalhista e Previdenciária">
+            </div>
+        </div>
+    </section>
+
+    <div class="credibility-bar reveal">
+        <div class="container credibility-content">
+            <div class="credibility-item"><i class="fa-solid fa-scale-balanced"></i> Atendimento Especializado</div>
+            <div class="credibility-item"><i class="fa-solid fa-laptop"></i> Atendimento Online</div>
+            <div class="credibility-item"><i class="fa-solid fa-location-dot"></i> Marechal Hermes, RJ</div>
+            <div class="credibility-item"><i class="fa-solid fa-check-circle"></i> Atendimento Personalizado</div>
+        </div>
+    </div>
+
+    <section class="about reveal" id="sobre">
+        <div class="container about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ambiente de Atendimento - Dra. Raphaela Grossi">
+            </div>
+            <div class="about-text">
+                <h2>Atendimento Jurídico com Clareza, Respeito e Compromisso</h2>
+                <p>Questões relacionadas ao trabalho, aposentadoria e benefícios previdenciários podem gerar dúvidas e preocupações importantes. Nesses momentos, ter acesso a uma orientação jurídica qualificada faz toda a diferença.</p>
+                <p>Nossa atuação é voltada para trabalhadores, aposentados, pensionistas e segurados do INSS que buscam informações seguras e acompanhamento jurídico responsável.</p>
+                <p>Cada caso é analisado de forma individual, com atenção aos detalhes e comunicação clara em todas as etapas, para que você compreenda suas possibilidades e tome decisões com mais segurança.</p>
+                <br>
+                <a href="https://wa.me/5521999782494" target="_blank" class="btn btn-primary">Conversar com uma Advogada</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="servicos">
+        <div class="container">
+            <div class="services-header reveal">
+                <h2>Como Podemos Ajudar</h2>
+            </div>
+            
+            <div class="services-grid reveal">
+                <div class="service-category">Direito Trabalhista</div>
+                
+                <div class="service-card">
+                    <i class="fa-solid fa-file-signature"></i>
+                    <h3>Demissão e Verbas Rescisórias</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <h3>Horas Extras e Direitos</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-id-card"></i>
+                    <h3>Reconhecimento de Vínculo</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Assédio Moral e Sexual</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-truck-medical"></i>
+                    <h3>Acidente e Doença Ocupacional</h3>
+                </div>
+            </div>
+
+            <div class="services-grid reveal">
+                <div class="service-category">Direito Previdenciário</div>
+                
+                <div class="service-card">
+                    <i class="fa-solid fa-user-clock"></i>
+                    <h3>Aposentadorias</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-bed-pulse"></i>
+                    <h3>Benefícios por Incapacidade</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                    <h3>BPC/LOAS</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                    <h3>Pensão por Morte</h3>
+                </div>
+                <div class="service-card">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    <h3>Revisão de Benefícios</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="identification reveal">
+        <div class="container">
+            <h2>Você Está Passando Por Alguma Dessas Situações?</h2>
+            
+            <div class="checklist-grid">
+                <div class="checklist-item">
+                    <i class="fa-solid fa-check"></i>
+                    <p>Foi demitido e tem dúvidas sobre seus direitos?</p>
+                </div>
+                <div class="checklist-item">
+                    <i class="fa-solid fa-check"></i>
+                    <p>Trabalhou sem carteira assinada?</p>
+                </div>
+                <div class="checklist-item">
+                    <i class="fa-solid fa-check"></i>
+                    <p>Não recebeu corretamente horas extras?</p>
+                </div>
+                <div class="checklist-item">
+                    <i class="fa-solid fa-check"></i>
+                    <p>Sofreu acidente de trabalho?</p>
+                </div>
+                <div class="checklist-item">
+                    <i class="fa-solid fa-check"></i>
+                    <p>Teve benefício do INSS negado?</p>
+                </div>
+                <div class="checklist-item">
+                    <i class="fa-solid fa-check"></i>
+                    <p>Está planejando sua aposentadoria?</p>
+                </div>
+                <div class="checklist-item">
+                    <i class="fa-solid fa-check"></i>
+                    <p>Recebe aposentadoria e deseja verificar possíveis revisões?</p>
+                </div>
+            </div>
+
+            <p class="identification-final">Se você se identificou com alguma dessas situações, uma análise jurídica pode ajudar a esclarecer seus direitos.</p>
+            <a href="https://wa.me/5521999782494" target="_blank" class="btn btn-primary">Tirar Minhas Dúvidas Agora</a>
+        </div>
+    </section>
+
+    <section class="differentials reveal">
+        <div class="container">
+            <div class="differentials-header">
+                <h2>Por Que Escolher Nosso Atendimento?</h2>
+            </div>
+            
+            <div class="differentials-grid">
+                <div class="diff-card">
+                    <i class="fa-regular fa-comments"></i>
+                    <h3>Atendimento Humanizado</h3>
+                    <p>Cada cliente é recebido com atenção, respeito e escuta ativa.</p>
+                </div>
+                <div class="diff-card">
+                    <i class="fa-regular fa-lightbulb"></i>
+                    <h3>Comunicação Clara</h3>
+                    <p>Explicações simples e objetivas.</p>
+                </div>
+                <div class="diff-card">
+                    <i class="fa-solid fa-user-check"></i>
+                    <h3>Análise Individualizada</h3>
+                    <p>Cada caso recebe atenção específica.</p>
+                </div>
+                <div class="diff-card">
+                    <i class="fa-solid fa-handshake-simple"></i>
+                    <h3>Transparência</h3>
+                    <p>Informações claras durante todo o atendimento.</p>
+                </div>
+                <div class="diff-card">
+                    <i class="fa-solid fa-globe"></i>
+                    <h3>Atendimento Online</h3>
+                    <p>Mais comodidade para clientes de qualquer localidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section reveal">
+        <div class="container">
+            <h2>Precisa de Orientação Jurídica?</h2>
+            <p>Entre em contato pelo WhatsApp para apresentar sua situação e receber informações sobre os próximos passos.</p>
+            <a href="https://wa.me/5521999782494" target="_blank" class="btn btn-primary">
+                <i class="fa-brands fa-whatsapp"></i> Enviar Mensagem pelo WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <section class="faq reveal">
+        <div class="container">
+            <div class="faq-header">
+                <h2>Perguntas Frequentes</h2>
+            </div>
+            
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Como funciona o primeiro atendimento?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>No primeiro atendimento, vamos conversar sobre a sua situação, entender os detalhes do seu caso e verificar se há viabilidade jurídica, sempre de forma transparente e acolhedora.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        O atendimento pode ser realizado online?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Sim, oferecemos a comodidade do atendimento 100% online para todo o Brasil, através de videochamadas ou diretamente pelo WhatsApp.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Quais documentos devo separar?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Geralmente, documentos pessoais (RG/CPF), carteira de trabalho, contracheques, extrato do FGTS ou laudos médicos (em casos previdenciários e de acidentes). Avaliaremos a necessidade específica durante o atendimento.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Meu benefício foi negado. O que fazer?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Caso o INSS negue o seu benefício, é possível entrar com um recurso administrativo ou ingressar com uma ação judicial. Analisaremos a carta de concessão ou indeferimento para definir o melhor caminho.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Tenho dúvidas sobre minha aposentadoria.
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Podemos realizar um planejamento previdenciário para avaliar seu tempo de contribuição, verificar se existem pendências no CNIS e simular quando e com qual valor você poderá se aposentar.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Quanto tempo demora um processo?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>O tempo de duração de um processo varia muito conforme a complexidade do caso e a agilidade da Vara (trabalhista ou federal) em que ele tramita. Trabalhamos para que seja o mais célere possível, mantendo você sempre informado.</p>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        Posso falar diretamente pelo WhatsApp?
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Sim! O WhatsApp é nosso principal canal de comunicação, garantindo um atendimento rápido, próximo e acessível para tirar suas dúvidas iniciais.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo">
+                    <h3>Dra. Raphaela Grossi</h3>
+                    <p>Advogada Trabalhista e Previdenciária</p>
+                    <p>OAB/RJ 252826</p>
+                </div>
+                
+                <div class="footer-info">
+                    <h4>Contato</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> <span>Rua Piracaia, 160, Marechal Hermes<br>Rio de Janeiro - RJ</span></p>
+                    <p><i class="fa-brands fa-whatsapp"></i> <span>(21) 99978-2494</span></p>
+                    <p><i class="fa-solid fa-envelope"></i> <span>grossi.raphaela21@gmail.com</span></p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre Mim</a></li>
+                        <li><a href="#servicos">Áreas de Atuação</a></li>
+                        <li><a href="#faq">Dúvidas Frequentes</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-disclaimer">
+                <p>"Este site possui caráter exclusivamente informativo, em conformidade com as normas do Provimento 205/2021 da OAB. As informações disponibilizadas não constituem promessa de resultado."</p>
+                <p style="margin-top: 10px;">&copy; 2026 Dra. Raphaela Grossi. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5521999782494" class="whatsapp-float" target="_blank" aria-label="Falar pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Lógica do Accordion (FAQ)
+        const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', () => {
+                const item = header.parentElement;
+                const content = item.querySelector('.accordion-content');
+                
+                // Fechar todos os outros
+                const currentlyActive = document.querySelector('.accordion-item.active');
+                if(currentlyActive && currentlyActive !== item) {
+                    currentlyActive.classList.remove('active');
+                    currentlyActive.querySelector('.accordion-content').style.maxHeight = null;
+                }
+
+                // Alternar o atual
+                item.classList.toggle('active');
+                
+                if (item.classList.contains('active')) {
+                    content.style.maxHeight = content.scrollHeight + "px";
+                } else {
+                    content.style.maxHeight = null;
+                }
+            });
+        });
+
+        // Animação de Scroll (Reveal)
+        const reveals = document.querySelectorAll(".reveal");
+
+        function revealOnScroll() {
+            for (let i = 0; i < reveals.length; i++) {
+                const windowHeight = window.innerHeight;
+                const elementTop = reveals[i].getBoundingClientRect().top;
+                const elementVisible = 100; // Distância antes de aparecer
+
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        // Checar ao rolar a página
+        window.addEventListener("scroll", revealOnScroll);
+        // Checar assim que a página carregar
+        revealOnScroll();
+    </script>
+</body>
+</html>
